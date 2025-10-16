@@ -1,0 +1,60 @@
+Brusautomat
+
+Ideer:
+Multidimensjonal tabell for å representere rad og kolonne i maskinen.
+Multidimensjonal tabell for å representere sammenligning av priser basert på dato. 
+
+Vare[,] utvalgsListe = new Vare[10, 10];
+
+Kanskje lese utvalget av en .txt fil.
+Kanskje ha alle varenavn og varepriser i hver sin tabell;
+
+Kodeflyt:
+
+struktur av en Vare
+    {
+        varenavn = vare;
+        pris for varen = pris;
+    };
+
+Tabell for Vare
+Vare[]
+
+klasser:
+Utvalg{
+    Metoder/Funksjoner
+    streng varenavn
+    heltall pris
+    struktur av en Vare
+    {
+        varenavn = vare;
+        pris for varen = pris;
+    };
+    Tabell for Vare
+}
+
+Brusautomat {
+
+    Kjør funksjonen KlarerVareutvalg
+    Hvis: "innkjøp ikke er intensjonen"{
+        avslutt programmet.
+    } Hvis innkjøp er intensjonen {
+        Hvis du ikke har nok penger til en vare {
+            Skriv i terminalen: "Kom tilbake når du har mer å rutte med."
+        } ellers {
+            Kjør funksjonen: "VelgFraUtvalg";
+        }
+    }
+    
+    PengerPåBok() {
+    Spør bruker via terminalen hvor mye penger en har å rutte med.
+    Skriv in i terminalen hvor feit lommeboka er i kroner og øre.
+    }
+}
+
+
+PengerPåBok() {
+    Skriv in i terminalen hvor feit lommeboka er i kroner og øre.
+}
+
+
